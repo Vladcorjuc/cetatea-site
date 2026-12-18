@@ -1,33 +1,40 @@
 {
-  "stripeLink": "https://buy.stripe.com/test_8x23cxfEzgCT2k74BfaAw00",
-  "notaFinal": "Pentru orice întrebare legată de donații, ne poți contacta direct.",
   "titlu": "Donează",
-  "paypalLink": "",
+  "verset": "Fiecare să dea după cum a hotărât în inima lui: nu cu părere de rău sau de silă, căci pe cine dă cu bucurie îl iubește Dumnezeu.",
   "versetReferinta": "2 Corinteni 9:7",
-  "revolutLink": "",
-  "introText": "Îți mulțumim că vrei să susții lucrarea Bisericii Cetatea. Darurile tale ne ajută să continuăm închinarea, ucenicia și implicarea în comunitatea din Lisaura. Poți dona cu cardul sau prin transfer bancar, folosind detaliile de mai jos.",
+  "introText": "Îți mulțumim că vrei să susții lucrarea Bisericii Cetatea. Darurile tale ne ajută să continuăm închinarea, ucenicia și implicarea în comunitatea din Lisaura. Poți dona folosind detaliile de mai jos.",
+  "stripeLink": "https://buy.stripe.com/test_8x23cxfEzgCT2k74BfaAw00",
   "conturi": [
     {
       "valuta": "RON",
-      "numeCont": " ",
-      "banca": " ",
-      "iban": " ",
-      "swift": " "
+      "numeCont": "BISERICA PENTICOSTALA CETATEA LISAURA",
+      "banca": "BANCA TRANSILVANIA (BT)",
+      "iban": "RO15BTRLRONCRT0DJ0610101",
+      "swift": "  "
     },
     {
       "valuta": "EUR",
-      "numeCont": " ",
-      "banca": " ",
-      "iban": " ",
-      "swift": " "
+      "numeCont": "BISERICA PENTICOSTALA CETATEA LISAURA",
+      "banca": "BANCA TRANSILVANIA (BT)",
+      "iban": "RO59BTRLEURCRT0DJ0610101",
+      "swift": "  "
     },
     {
-      "valuta": "Revolut",
-      "numeCont": " ",
-      "banca": " ",
-      "iban": " ",
+      "valuta": "USD",
+      "numeCont": "BISERICA PENTICOSTALA CETATEA LISAURA",
+      "banca": "BANCA TRANSILVANIA (BT)",
+      "iban": "RO71BTRLUSDCRT0DJ0610101",
+      "swift": "  "
+    },
+    {
+      "valuta": "GBP",
+      "numeCont": "BISERICA PENTICOSTALA CETATEA LISAURA",
+      "banca": "BANCA TRANSILVANIA (BT)",
+      "iban": "RO30BTRLGBPCRT0DJ0610101",
       "swift": " "
     }
   ],
-  "verset": "Fiecare să dea după cum a hotărât în inima lui: nu cu părere de rău sau de silă, căci pe cine dă cu bucurie îl iubește Dumnezeu."
+  "paypalLink": "",
+  "revolutLink": "",
+  "notaFinal": "Pentru orice întrebare legată de donații, ne poți contacta direct."
 }
